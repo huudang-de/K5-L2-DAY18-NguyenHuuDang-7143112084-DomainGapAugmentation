@@ -1,0 +1,16 @@
+{
+  "note": "Them lat ngang fliplr=0.5 de tang da dang goc nhin ma khong lam meo vat the.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
